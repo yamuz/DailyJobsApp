@@ -1,0 +1,32 @@
+<resources>
+    <string name="app_name">Daily Jobs</string>
+    <string name="notification_title">⏰ Daily Reminder</string>
+    <string name="notification_text">Time for: %1$s</string>
+    <string name="notification_big_text">It\'s time to do your daily job:\n\n%1$s %2$s</string>
+    <string name="notification_channel_name">Daily Job Reminders</string>
+    <string name="notification_channel_desc">Notifications for your daily job reminders</string>
+    <string name="delete_job_title">Delete Job</string>
+    <string name="delete_job_message">Delete \"%1$s\"? The daily notification will be cancelled.</string>
+    <string name="delete_button">Delete</string>
+    <string name="cancel_button">Cancel</string>
+    <string name="add_job_title">Add Daily Job</string>
+    <string name="add_button">Add</string>
+    <string name="job_name_label">Job Name</string>
+    <string name="job_name_hint">e.g. Morning Exercise</string>
+    <string name="notification_time_label">Notification Time</string>
+    <string name="notification_time_desc">You will be notified at this time every day</string>
+    <string name="no_jobs_title">No daily jobs yet</string>
+    <string name="no_jobs_desc">Tap the + button to add your first job\nand get daily reminders</string>
+    <string name="add_job_button">Add Job</string>
+    <string name="delete_job_content_description">Delete job</string>
+    <string name="job_name_required">Job name is required</string>
+    <string name="bell_emoji">🔔</string>
+    <string name="job_time_format">%1$s %2$s every day</string>
+    <string name="job_scheduled_msg">\"%1$s\" scheduled at %2$s daily ✅</string>
+    <string name="job_deleted_msg">\"%1$s\" deleted</string>
+    <string name="notification_permission_denied">Notification permission denied. Jobs will be saved but won\'t notify.</string>
+    <string name="exact_alarm_permission_title">Exact Alarm Permission Needed</string>
+    <string name="exact_alarm_permission_message">To deliver notifications at the exact time you choose, please enable \'Alarms &amp; reminders\' for this app in Settings.</string>
+    <string name="open_settings">Open Settings</string>
+    <string name="skip_button">Skip</string>
+</resources>
